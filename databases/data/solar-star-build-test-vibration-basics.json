@@ -1,0 +1,30 @@
+{
+ "name": "Vibration Basics \u2014 normal public database",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Vibration Basics: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not a real satellite, not launch/operations advice. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "SSS-build-test-vibration-basics",
+   "title": "Vibration Basics",
+   "category": "Build & Test",
+   "topic": "vibration-basics",
+   "kind": "solar-satellite",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Vibration Basics: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not a real satellite, not launch/operations advice. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/#SSS-build-test-vibration-basics",
+   "source": "Public solar/satellite educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "e27f9df7611a67cf"
+  }
+ ]
+}

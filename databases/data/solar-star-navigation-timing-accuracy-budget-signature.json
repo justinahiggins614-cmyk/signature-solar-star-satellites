@@ -1,0 +1,30 @@
+{
+ "name": "Accuracy Budget \u2014 normal Signature database",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Accuracy Budget: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not a real satellite, not launch/operations advice. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "SSS-navigation-timing-accuracy-budget",
+   "title": "Accuracy Budget",
+   "category": "Navigation & Timing",
+   "topic": "accuracy-budget",
+   "kind": "solar-satellite",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Accuracy Budget: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not a real satellite, not launch/operations advice. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/#SSS-navigation-timing-accuracy-budget",
+   "source": "Public solar/satellite educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "ff37da0af15ab7dd"
+  }
+ ]
+}

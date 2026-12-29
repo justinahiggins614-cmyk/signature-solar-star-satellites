@@ -1,0 +1,30 @@
+{
+ "name": "Agriculture Monitoring \u2014 normal Signature database",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Agriculture Monitoring: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not a real satellite, not launch/operations advice. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "SSS-earth-observation-agriculture-monitoring",
+   "title": "Agriculture Monitoring",
+   "category": "Earth Observation",
+   "topic": "agriculture-monitoring",
+   "kind": "solar-satellite",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Agriculture Monitoring: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not a real satellite, not launch/operations advice. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/#SSS-earth-observation-agriculture-monitoring",
+   "source": "Public solar/satellite educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "7183f9fc886cbe9b"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "Thermal Vacuum Basics \u2014 2.0 public database",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Thermal Vacuum Basics: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not a real satellite, not launch/operations advice. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "SSS-build-test-thermal-vacuum-basics",
+   "title": "Thermal Vacuum Basics",
+   "category": "Build & Test",
+   "topic": "thermal-vacuum-basics",
+   "kind": "solar-satellite",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Thermal Vacuum Basics: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not a real satellite, not launch/operations advice. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/#SSS-build-test-thermal-vacuum-basics",
+   "source": "Public solar/satellite educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "dcec032cadb5282a"
+  }
+ ]
+}

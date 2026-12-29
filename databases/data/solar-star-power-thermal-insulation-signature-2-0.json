@@ -1,0 +1,30 @@
+{
+ "name": "Insulation \u2014 2.0 Signature database",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Insulation: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not a real satellite, not launch/operations advice. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "SSS-power-thermal-insulation",
+   "title": "Insulation",
+   "category": "Power & Thermal",
+   "topic": "insulation",
+   "kind": "solar-satellite",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Insulation: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not a real satellite, not launch/operations advice. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/#SSS-power-thermal-insulation",
+   "source": "Public solar/satellite educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "66d0c3388235c45e"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+SOURCES / HONEST SCOPE — 2026-12-28
+Ideas mined privately from Justin's Facebook topic search (feed CLI not connected; social topic search used). Per standing rule Facebook is never cited publicly; no post text, names, or links are reproduced here or on the site. Ideas taken: L1 space-weather sentinel, solar-storm shield constellation, space solar power beaming / orbital sunflower / space power grid, inside-a-satellite systems.
+Public educational basis: standard orbital mechanics (Kepler, vis-viva), solar irradiance ~1361 W/m2, photovoltaic and link-budget textbook formulas, Lagrange points, space-weather concepts. Original Signature treatment only.
+Speculative sections (nanoplasma, light bots, void bots, binary computation amid, portals): SIMULATOR / CONCEPT ONLY, labeled speculative, not built hardware, not proven physics.
+Boundary: educational only. No defeating/neutralizing satellites or defense systems, no weapons, no launch/operations instructions for real spacecraft.
+ChatGPT: not consulted in this run — no claim.

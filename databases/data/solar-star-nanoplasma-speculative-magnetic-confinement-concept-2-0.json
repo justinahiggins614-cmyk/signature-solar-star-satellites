@@ -1,0 +1,30 @@
+{
+ "name": "Magnetic Confinement Concept \u2014 2.0 public database",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Magnetic Confinement Concept: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: SPECULATIVE SIMULATOR \u2014 concept only, not built hardware, not proven physics. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "SSS-nanoplasma-speculative-magnetic-confinement-concept",
+   "title": "Magnetic Confinement Concept",
+   "category": "Nanoplasma (speculative)",
+   "topic": "magnetic-confinement-concept",
+   "kind": "speculative-simulator",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Magnetic Confinement Concept: interactive orbit/power/link model, step simulator, calculator and checklist in browser. Honest label: SPECULATIVE SIMULATOR \u2014 concept only, not built hardware, not proven physics. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/#SSS-nanoplasma-speculative-magnetic-confinement-concept",
+   "source": "Public solar/satellite educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "e15e710beac11276"
+  }
+ ]
+}
