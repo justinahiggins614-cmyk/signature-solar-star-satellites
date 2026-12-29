@@ -1,0 +1,15 @@
+{
+ "capability": {
+  "id": "signature-universal-mixed-system",
+  "name": "Universal Mixed System \u2014 own gauntlet",
+  "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/universal-mixed-system/",
+  "task": "universal mixed system database ai generator simulator",
+  "status": "live"
+ },
+ "records": 20,
+ "databases": 84,
+ "separate": true,
+ "combined_preserved": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/",
+ "note": "Apply to master registry/brain/router/tools/api/llms/SW + links.",
+ "interim_hosting": "Own separate site under combined repo while GitHub repo-creation cooldown clears; migrate to own repo signature-universal-mixed-system next wave. Combined root preserved."
+}

@@ -1,0 +1,9 @@
+{
+ "name": "Solar Star Satellite System 2.0",
+ "short_name": "Solar Star Satellite",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#050a24",
+ "theme_color": "#050a24",
+ "icons": []
+}

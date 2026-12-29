@@ -1,0 +1,15 @@
+{
+ "capability": {
+  "id": "signature-solar-star",
+  "name": "Solar Star \u2014 own gauntlet",
+  "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/solar-star/",
+  "task": "solar star database ai generator simulator",
+  "status": "live"
+ },
+ "records": 26,
+ "databases": 108,
+ "separate": true,
+ "combined_preserved": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellites/",
+ "note": "Apply to master registry/brain/router/tools/api/llms/SW + links.",
+ "interim_hosting": "Own separate site under combined repo while GitHub repo-creation cooldown clears; migrate to own repo signature-solar-star next wave. Combined root preserved."
+}

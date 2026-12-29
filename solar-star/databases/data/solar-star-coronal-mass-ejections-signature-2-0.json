@@ -1,0 +1,31 @@
+{
+ "name": "Coronal Mass Ejections \u2014 2.0 Signature database",
+ "gauntlet": "Solar Star",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Coronal Mass Ejections in the Solar Star gauntlet: interactive model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not real hardware, not operations advice. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "SOL-coronal-mass-ejections",
+   "title": "Coronal Mass Ejections",
+   "category": "Solar Star",
+   "topic": "coronal-mass-ejections",
+   "kind": "educational",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Coronal Mass Ejections in the Solar Star gauntlet: interactive model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not real hardware, not operations advice. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star/#SOL-coronal-mass-ejections",
+   "source": "Public educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "44fd7b9c3474d457"
+  }
+ ]
+}

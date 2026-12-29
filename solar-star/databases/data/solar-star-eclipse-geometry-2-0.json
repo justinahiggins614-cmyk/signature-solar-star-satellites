@@ -1,0 +1,31 @@
+{
+ "name": "Eclipse Geometry \u2014 2.0 public database",
+ "gauntlet": "Solar Star",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Eclipse Geometry in the Solar Star gauntlet: interactive model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not real hardware, not operations advice. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "SOL-eclipse-geometry",
+   "title": "Eclipse Geometry",
+   "category": "Solar Star",
+   "topic": "eclipse-geometry",
+   "kind": "educational",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Eclipse Geometry in the Solar Star gauntlet: interactive model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not real hardware, not operations advice. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star/#SOL-eclipse-geometry",
+   "source": "Public educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "752f0a54ecf4e62e"
+  }
+ ]
+}

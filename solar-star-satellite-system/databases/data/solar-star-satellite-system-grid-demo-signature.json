@@ -1,0 +1,31 @@
+{
+ "name": "Grid Demo \u2014 normal Signature database",
+ "gauntlet": "Solar Star Satellite System",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "updated": "2026-12-28",
+ "honest": "Working replacement/simulator for Grid Demo in the Solar Star Satellite System gauntlet: interactive model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not real hardware, not operations advice. No defeating satellites/defense content.",
+ "records": [
+  {
+   "id": "SOL-grid-demo",
+   "title": "Grid Demo",
+   "category": "Solar Star Satellite System",
+   "topic": "grid-demo",
+   "kind": "educational",
+   "make": [
+    "database",
+    "AI assistant",
+    "independent generator",
+    "calculator",
+    "patent/spec draft (NOT FILED)",
+    "lesson",
+    "website normal+2.0+phone"
+   ],
+   "replacement": "Working replacement/simulator for Grid Demo in the Solar Star Satellite System gauntlet: interactive model, step simulator, calculator and checklist in browser. Honest label: EDUCATIONAL SIMULATOR \u2014 published model values, not real hardware, not operations advice. No defeating satellites/defense content.",
+   "status": "LIVE replacement/simulator + database + generator forms",
+   "url": "https://justinahiggins614-cmyk.github.io/signature-solar-star-satellite-system/#SOL-grid-demo",
+   "source": "Public educational knowledge + ideas mined privately 2026-12-28; original Signature treatment, no copied content, no public citation of private feed",
+   "seed": "8ac31bfe672f6530"
+  }
+ ]
+}
