@@ -1,4 +1,4 @@
-SOLAR STAR SATELLITES FULL LIST — 220 records
+SOLAR STAR SATELLITES FULL LIST — 235 records
 SSS-solar-star-sun-structure | Solar Star | Sun Structure | simulator included
 SSS-solar-star-corona | Solar Star | Corona | simulator included
 SSS-solar-star-solar-wind | Solar Star | Solar Wind | simulator included
@@ -203,6 +203,21 @@ SSS-portals-speculative-energy-unknown | Portals (speculative) | Energy Unknown 
 SSS-portals-speculative-safety-limits | Portals (speculative) | Safety Limits | simulator included
 SSS-portals-speculative-honest-limits | Portals (speculative) | Honest Limits | simulator included
 SSS-portals-speculative-story-portal | Portals (speculative) | Story Portal | simulator included
+SSS-cosmic-genesis-deployment-speculative-cosmic-genesis-system | Cosmic Genesis Deployment (speculative) | Cosmic Genesis System | simulator included
+SSS-cosmic-genesis-deployment-speculative-seven-a-pattern | Cosmic Genesis Deployment (speculative) | Seven A Pattern | simulator included
+SSS-cosmic-genesis-deployment-speculative-deployment-rings | Cosmic Genesis Deployment (speculative) | Deployment Rings | simulator included
+SSS-cosmic-genesis-deployment-speculative-genesis-seed-satellite | Cosmic Genesis Deployment (speculative) | Genesis Seed Satellite | simulator included
+SSS-cosmic-genesis-deployment-speculative-sunlight-sharing-concept | Cosmic Genesis Deployment (speculative) | Sunlight Sharing Concept | simulator included
+SSS-cosmic-genesis-deployment-speculative-beaming-demo-concept | Cosmic Genesis Deployment (speculative) | Beaming Demo Concept | simulator included
+SSS-cosmic-genesis-deployment-speculative-storm-loss-lessons | Cosmic Genesis Deployment (speculative) | Storm Loss Lessons | simulator included
+SSS-cosmic-genesis-deployment-speculative-sword-and-shield-constellation | Cosmic Genesis Deployment (speculative) | Sword And Shield Constellation | simulator included
+SSS-cosmic-genesis-deployment-speculative-space-power-grid-demo | Cosmic Genesis Deployment (speculative) | Space Power Grid Demo | simulator included
+SSS-cosmic-genesis-deployment-speculative-orbital-sunflower-array | Cosmic Genesis Deployment (speculative) | Orbital Sunflower Array | simulator included
+SSS-cosmic-genesis-deployment-speculative-rectenna-field | Cosmic Genesis Deployment (speculative) | Rectenna Field | simulator included
+SSS-cosmic-genesis-deployment-speculative-concept-registry | Cosmic Genesis Deployment (speculative) | Concept Registry | simulator included
+SSS-cosmic-genesis-deployment-speculative-legally-ready-concepts | Cosmic Genesis Deployment (speculative) | Legally Ready Concepts | simulator included
+SSS-cosmic-genesis-deployment-speculative-speculative-labels | Cosmic Genesis Deployment (speculative) | Speculative Labels | simulator included
+SSS-cosmic-genesis-deployment-speculative-honest-limits | Cosmic Genesis Deployment (speculative) | Honest Limits | simulator included
 SSS-inspired-additions-solar-star-database | Inspired Additions | Solar Star Database | simulator included
 SSS-inspired-additions-solar-star-ai | Inspired Additions | Solar Star Ai | simulator included
 SSS-inspired-additions-solar-star-generator | Inspired Additions | Solar Star Generator | simulator included
